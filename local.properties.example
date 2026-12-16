@@ -1,0 +1,6 @@
+# Copy into local.properties (NEVER commit local.properties to git).
+# Neither RAZORPAY_KEY_ID nor RAZORPAY_KEY_SECRET needs to live in the APK!
+# Your backend (/create-order) supplies the public key_id dynamically and keeps
+# RAZORPAY_KEY_SECRET strictly on the server.
+
+PAYMENT_BACKEND_URL=https://polished-meadow-06a1.sandynivi.workers.dev/api
